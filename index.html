@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body id="top">
+  <!-- Header -->
+  <header>
+    <div class="header-background">
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+      </div>
+    </div>
+    
+    <div class="header-content">
+      <div class="logo-section">
+        <div class="logo">
+          <i class="fas fa-code"></i>
+          
+        </div>
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+      
+      <h1>PALLAVI U S</h1>
+    <img src="me.png.jpg" alt="My Photo" class="profile-pic">
+    <p class="about-me">
+        Hi, I'm Pallavi U S, a passionate <strong>MERN Stack Aspirant</strong> who loves creating efficient, scalable, and user-friendly solutions.
+      </p>
+      
+      <!-- Tech Stack Icons -->
+      <div class="tech-stack">
+        <div class="tech-item" title="JavaScript">
+          <i class="fab fa-js-square"></i>
+        </div>
+        <div class="tech-item" title="React">
+          <i class="fab fa-react"></i>
+        </div>
+        <div class="tech-item" title="Node.js">
+          <i class="fab fa-node-js"></i>
+        </div>
+        <div class="tech-item" title="MongoDB">
+          <i class="fas fa-database"></i>
+        </div>
+        <div class="tech-item" title="HTML5">
+          <i class="fab fa-html5"></i>
+        </div>
+        <div class="tech-item" title="CSS3">
+          <i class="fab fa-css3-alt"></i>
+        </div>
+        <div class="tech-item" title="Git">
+          <i class="fab fa-git-alt"></i>
+        </div>
+        <div class="tech-item" title="Python">
+          <i class="fab fa-python"></i>
+        </div>
+      </div>
+      
+    <!-- Responsive Navbar -->
+    <nav class="navbar">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+       <ul>
+         <li><a href="#top"><i class="fa-solid fa-house"></i> Home</a></li>
+         <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+         <li><a href="#skills"><i class="fa-solid fa-cogs"></i> Skills</a></li>
+         <li><a href="#projects"><i class="fa-solid fa-diagram-project"></i> Projects</a></li>
+         <li><a href="#timeline"><i class="fa-solid fa-timeline"></i> Journey</a></li>
+         <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+       </ul>
+    </nav>
+    </div>
+  </header>
+  <!-- ...existing code... -->
+
+  
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>I'm a passionate MERN Stack developer with a strong foundation in modern web technologies. I love turning complex problems into simple, beautiful, and intuitive solutions.</p>
+          <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.</p>
+          <div class="stats">
+            <div class="stat-item">
+              <i class="fas fa-code"></i>
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span class="stat-number">1+</span>
+              <span class="stat-label">Years Learning</span>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-coffee"></i>
+              <span class="stat-number">500+</span>
+              <span class="stat-label">Cups of Coffee</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <div class="image-container">
+            <img src="me.png.jpg" alt="Pallavi U S" class="about-img">
+            <div class="image-overlay">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <h2>Skills & Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <i class="fab fa-html5"></i>
+              <span>HTML</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-css3-alt"></i>
+              <span>CSS</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-js-square"></i>
+              <span>JavaScript</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-react"></i>
+              <span>React</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="60%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <i class="fab fa-node-js"></i>
+              <span>Node.js</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="50%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-database"></i>
+              <span>MongoDB</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="40%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-python"></i>
+              <span>Python</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="60%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-cloud"></i>
+              <span>Express.js</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="55%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <i class="fab fa-git-alt"></i>
+              <span>Git</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-mobile-alt"></i>
+              <span>Responsive Design</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-paint-brush"></i>
+              <span>VS Code</span>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+    <h2>My Projects</h2>
+    <div class="card-container">
+      <div class="card">
+          <div class="card-image">
+            <div class="project-placeholder">
+              <i class="fas fa-building"></i>
+            </div>
+            <div class="card-overlay">
+              <div class="project-links">
+                <a href="https://github.com/pallavius/PropertyDashboard" target="_blank" class="project-link">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h3>Property Listing Dashboard</h3>
+            <p>Developed a responsive Property Listing Dashboard with features including property filtering by type, search functionality, and interactive maps.</p>
+            <div class="tech-badges">
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">React</span>
+            </div>
+            <div class="card-actions">
+              <a href="https://github.com/pallavius/PropertyDashboard" target="_blank" class="btn btn-primary">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <a href="#" class="btn btn-secondary">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-image">
+            <div class="project-placeholder">
+              <i class="fas fa-address-book"></i>
+            </div>
+            <div class="card-overlay">
+              <div class="project-links">
+                <a href="https://github.com/pallavius/ContactManager" target="_blank" class="project-link">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h3>Contact Manager API</h3>
+            <p>A RESTful API developed using Node.js, Express, and MongoDB (via Mongoose) designed for efficient contact management with CRUD operations.</p>
+            <div class="tech-badges">
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Express</span>
+              <span class="tech-badge">MongoDB</span>
+              <span class="tech-badge">REST API</span>
+            </div>
+            <div class="card-actions">
+              <a href="https://github.com/pallavius/ContactManager" target="_blank" class="btn btn-primary">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <a href="#" class="btn btn-secondary">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+      </div>
+        
+      <div class="card">
+          <div class="card-image">
+            <div class="project-placeholder">
+              <i class="fas fa-globe"></i>
+            </div>
+            <div class="card-overlay">
+              <div class="project-links">
+                <a href="https://github.com/pallavius/3dsolarsystem" target="_blank" class="project-link">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <h3>3D Solar System Simulation</h3>
+            <p>Built a fully interactive 3D solar system using HTML, CSS, JavaScript, and Three.js with realistic planetary movements and orbital mechanics.</p>
+            <div class="tech-badges">
+              <span class="tech-badge">Three.js</span>
+              <span class="tech-badge">WebGL</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">3D Graphics</span>
+            </div>
+            <div class="card-actions">
+              <a href="https://github.com/pallavius/3dsolarsystem" target="_blank" class="btn btn-primary">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <a href="#" class="btn btn-secondary">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Timeline Section -->
+  <section id="timeline">
+    <div class="container">
+      <h2>My Journey</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-content">
+            <h3>Electronics and Communication Degree</h3>
+            <span class="timeline-date">2022 - 2026</span>
+            <p>Completing Bachelor's degree in ECE with focus on software development and web technologies.</p>
+            <p><b>ANTI-POACHING ALARM FOR FOREST TREES:</b></p>
+            <p>In the proposed IAFS, sensors send their readings to
+               an Arduino board, which is covered with water-resistant and fire-resistant material</p>
+             <p><b>GUARDIAN ANGEL SMART BRACELET FOR ENHANCED SAFETY: </b></p>
+            <p>Developedasmartwomen’s
+              safety device using GPS, GSM, and IoT technologies, offering an innovative and practical solution to enhance personal
+               security. </p>
+
+          </div>
+      </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="timeline-content">
+            <h3>Experience</h3>
+            <span class="timeline-date">SEP 15 2025 – OCT 1 2025 | Duration: 15 Days</span>
+            <p><b>Internship – Vebnox (Remote)</b></p>
+
+
+            <h4>Key Contributions:</h4>
+
+<p>1.Built a Personal Portfolio Website showcasing modern UI/UX.</p>
+
+<p>2.Designed and developed a Client Portfolio Website tailored to specific requirements.</p>
+
+<p>3.Implemented Data Scraping functionality using Map Scraping for business insights.</p>
+
+<p>4.Developed a Science for Sustainability page for Indus Crop Care Pvt. Ltd., highlighting eco-friendly agricultural solutions.</p>
+
+  Tech Stack Used: HTML, CSS, JavaScript. Web Scraping Tools (Apify ,Map Scrapping).</p>
+          </div>
+      </div>
+      
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <i class="fab fa-react"></i>
+          </div>
+          <div class="timeline-content">
+            
+          <div class="timeline-content">
+            <h3>React & MERN Stack Learning</h3>
+            <span class="timeline-date">2025</span>
+            <p>Dedicating time to mastering React, Node.js, Express, and MongoDB. Completed multiple projects and certifications.</p>
+            <p><b>PROPERTY LISTING DASHBOARD</b></p>
+            <p> Integrated modal component
+ for detailed property view using React portals. Designed a clean, mobile-friendly UI using CSS Modules and reusable
+ components.</p>
+ <p>1.CRUD operations:
+ Create, read, update, and delete contacts. 2.Development tools: Utilizes Nodemon for rapid development workflow.
+ 3.Typical contact data model includes fields such as name, email, phone, and address.</p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <p class="contact-subtitle">Let's work together to bring your ideas to life!</p>
+      
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h3>Email</h3>
+            <p>uspallavi1702@gmail.com</p>
+            <a href="mailto:uspallavi1702@gmail.com" class="contact-link">Send Email</a>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <h3>Phone</h3>
+            <p>+91 9108326234</p>
+            <a href="tel:+919876543210" class="contact-link">Call Now</a>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h3>Location</h3>
+            <p>Bellari, India</p>
+            <a href="#" class="contact-link">View Map</a>
+          </div>
+    </div>
+        
+        <div class="contact-form-container">
+    <form id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your Name" required />
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Your Email" required />
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" placeholder="Subject" required />
+              <i class="fas fa-tag"></i>
+            </div>
+            <div class="form-group">
+      <textarea id="message" placeholder="Your Message" required></textarea>
+              <i class="fas fa-comment"></i>
+            </div>
+            <button type="submit" class="submit-btn">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+    </form>
+    <p id="formResponse"></p>
+        </div>
+      </div>
+      
+      <div class="social-links">
+        <h3>Follow Me</h3>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/pallavi-u-s-199352333" target="_blank" class="social-link linkedin">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/pallavius" target="_blank" class="social-link github">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#" class="social-link twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="social-link instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" class="social-link codepen">
+            <i class="fab fa-codepen"></i>
+          </a>
+          <a href="#" class="social-link stackoverflow">
+            <i class="fab fa-stack-overflow"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- ...existing code... -->
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
